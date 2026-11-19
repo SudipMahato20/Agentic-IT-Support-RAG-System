@@ -1,0 +1,5 @@
+allowed_domains:
+  - support.microsoft.com
+  - learn.microsoft.com
+  - status.openai.com
+  - status.atlassian.com

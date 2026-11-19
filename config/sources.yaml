@@ -1,0 +1,6 @@
+sources:
+  - path: ./knowledge
+    type: markdown
+    owner: IT Operations
+    allowed_groups: ["employees", "it-support"]
+    refresh_minutes: 60
